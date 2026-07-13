@@ -1,0 +1,31 @@
+- query: "SSO outage Valentine's Day"
+  expected_meeting_ids:
+    - "01KQADC32D89E2B76B698E84"
+
+- query: "SCIM provisioning not available"
+  expected_meeting_ids:
+    - "01KQ5F364545B542671FF9CE"
+
+- query: "SOC 2 compliance evidence"
+  expected_meeting_ids:
+    - "01KQAFB8DBF6E1E2FDEF0B75"
+
+- query: "Nova Retail login failures"
+  expected_meeting_ids:
+    - "01KQADC32D89E2B76B698E84"
+
+- query: "billing overage charges"
+  expected_meeting_ids:
+    - "01KQ54917E3931712516916D"
+
+- query: "SIEM connector false positives"
+  expected_meeting_ids:
+    - "01KQ0CAE7F064EC93F0540CA"
+
+- query: "backup recovery RTO"
+  expected_meeting_ids:
+    - "01KQ764171AC27A3A94DC695"
+
+- query: "customer onboarding kickoff"
+  expected_meeting_ids:
+    - "01KQ9BB82FD97C9607D57E90"

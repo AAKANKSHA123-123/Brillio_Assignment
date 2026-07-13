@@ -1,0 +1,21 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - JWT_SECRET_KEY=aegis-dev-secret
+      - AUTH_DISABLED=false
+    volumes:
+      - ../interview-assignment/dataset:/data/dataset:ro
+    command: python main.py
+
+  dashboard:
+    build: .
+    ports:
+      - "8501:8501"
+    environment:
+      - AUTH_DISABLED=false
+    depends_on:
+      - api
+    command: streamlit run dashboard/app.py --server.address=0.0.0.0

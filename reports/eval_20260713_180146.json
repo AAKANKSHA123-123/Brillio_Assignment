@@ -1,0 +1,18 @@
+{
+  "summarization": {
+    "task": "summarization",
+    "evaluated_meetings": 20,
+    "rouge_l_mean": 0.0765,
+    "topic_f1_mean": 1.0,
+    "sentiment_accuracy": 0.6,
+    "mode": "rule_based"
+  },
+  "retrieval": {
+    "task": "retrieval",
+    "query_count": 8,
+    "sparse_recall_at_5": 0.625,
+    "sparse_mrr_at_10": 0.625,
+    "hybrid_recall_at_5": 0.625,
+    "hybrid_mrr_at_10": 0.5625
+  }
+}
